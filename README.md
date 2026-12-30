@@ -1,5 +1,5 @@
 # Nuclear morphology of benign and malignant breast masses
-CBIO310 capstone (Track D). Student: [Your name], [Your ID].
+CBIO310 capstone (Track D). Student: [اhabiba essam], [231001460].
 
 ## Run
     pip install -r requirements.txt
