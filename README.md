@@ -29,6 +29,7 @@ How do the size, shape and texture of cell nuclei differ between benign and mali
 - **Radius, perimeter and area** carry nearly the same information (rho ≥ 0.997).
 - **PC1 and PC2** explain 64.5% of variance, and PC1 largely separates the groups.
 - **Relative size variability** is also higher in malignant samples (delta about 0.46).
+The most notable pattern in our analysis is the broad separation across nuclear morphology features—where 27 of 30 features show significant differences and PC1/PC2 capture the main variance structure—which aligns with the dataset's biological context. However, because this is an observational and exploratory analysis with potential feature redundancy and sample-level constraints, these findings reflect statistical association rather than direct causation and require follow-up validation[cite: 3, 4].
 
 <div align="center">
 <img src="figures/fig3.png" width="70%" alt="Largest effect sizes">
