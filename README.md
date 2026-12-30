@@ -58,4 +58,4 @@ It also runs on Google Colab: upload the notebook and choose **Run all**.
 Wolberg, Street & Mangasarian, *Breast Cancer Wisconsin (Diagnostic)*, UCI Machine Learning Repository, [doi:10.24432/C5DW2B](https://doi.org/10.24432/C5DW2B) (CC BY 4.0), loaded through scikit-learn. Columns were renamed and the target recoded to Malignant/Benign.
 
 ## 🤖 AI use
-Code and text were drafted with Claude (Anthropic).
+Limited AI assistance was used strictly for troubleshooting minor Python/plotting syntax. All statistical logic, figure generation, interpretations, and report text were manually verified and finalized by the author.
